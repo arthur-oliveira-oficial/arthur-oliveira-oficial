@@ -17,7 +17,7 @@ Construo software para saúde, gestão e serviços: de sistemas web completos a 
 
 ### Sobre mim
 
-Sou especialista em **banco de dados**, **engenheiro biomédico** e **desenvolvedor full-stack**. Como CIO da Clínica Masterclin, cuido da estratégia de tecnologia: sistemas internos, infraestrutura, segurança de dados e automação de equipamentos de análises clínicas e de imagem.
+Sou especialista em **banco de dados**, **engenheiro biomédico** e **desenvolvedor full-stack**. Como CTO da Clínica Masterclin, cuido da estratégia de tecnologia: sistemas internos, infraestrutura, segurança de dados e automação de equipamentos de análises clínicas e de imagem.
 
 Fora da clínica, desenvolvo produtos sob medida para empresas de Roraima e de outros estados, com foco em código bem organizado, tipagem forte e entrega em produção.
 
