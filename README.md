@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0ea5e9&height=180&section=header&text=Arthur%20Oliveira&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Banco%20de%20Dados%20%C2%B7%20Engenharia%20Biom%C3%A9dica&descSize=16&descAlignY=60" width="100%" alt="Arthur Oliveira" />
 
-**CIO da Clínica Masterclin** · Boa Vista, Roraima 🇧🇷
+**CTO da Clínica Masterclin** · Boa Vista, Roraima 🇧🇷
 
 Construo software para saúde, gestão e serviços: de sistemas web completos a integrações com equipamentos laboratoriais.
 
