@@ -1,6 +1,6 @@
 # Arthur Oliveira
 
-**CTO na Clínica Masterclin · Engenheiro Biomédico · Desenvolvedor Full-Stack**
+**CTO · Engenheiro Biomédico · Desenvolvedor Full-Stack**
 
 Desenvolvo software para saúde digital, gestão empresarial e automação, unindo engenharia biomédica, bancos de dados e desenvolvimento de sistemas web e mobile.
 
@@ -10,7 +10,7 @@ Boa Vista, Roraima, Brasil
 
 ## Sobre mim
 
-Sou especialista em banco de dados e lidero a área de tecnologia da Clínica Masterclin, atuando em sistemas internos, infraestrutura, segurança de dados e integração de equipamentos clínicos e laboratoriais.
+Sou especialista em banco de dados e atuo na liderança de tecnologia, no desenvolvimento de sistemas, na gestão de infraestrutura, na segurança de dados e na integração de equipamentos clínicos e laboratoriais.
 
 Também desenvolvo soluções sob medida para empresas, da modelagem de dados à entrega de aplicações em produção. Meu foco atual é a arquitetura de produtos SaaS com TypeScript, React, Hono, Bun e Prisma, além de automação e IA aplicada ao desenvolvimento de software.
 
